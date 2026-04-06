@@ -46,8 +46,8 @@ catalogs:
       specifier: ^5.9.3
       version: 5.9.3
     vite:
-      specifier: ^8.0.1
-      version: 8.0.1
+      specifier: ^7.3.2
+      version: 7.3.2
     vite-plugin-dts:
       specifier: ^4.5.4
       version: 4.5.4
@@ -146,19 +146,19 @@ importers:
         version: 5.9.3
       vite:
         specifier: 'catalog:'
-        version: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+        version: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
       vite-plugin-dts:
         specifier: 'catalog:'
-        version: 4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       vite-plugin-glsl:
         specifier: ^1.5.6
-        version: 1.5.6(@rollup/pluginutils@5.3.0(rollup@4.59.1))(esbuild@0.27.4)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 1.5.6(@rollup/pluginutils@5.3.0(rollup@4.59.1))(esbuild@0.27.4)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       vite-plugin-top-level-await:
         specifier: ^1.6.0
-        version: 1.6.0(@swc/helpers@0.5.18)(rollup@4.59.1)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 1.6.0(@swc/helpers@0.5.18)(rollup@4.59.1)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       vite-plugin-wasm:
         specifier: 'catalog:'
-        version: 3.6.0(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 3.6.0(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
 
   packages/docs:
     dependencies:
@@ -359,13 +359,13 @@ importers:
         version: 0.0.5
       vite-plugin-svgr:
         specifier: 'catalog:'
-        version: 4.5.0(rollup@4.59.1)(typescript@5.9.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 4.5.0(rollup@4.59.1)(typescript@5.9.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       vite-plugin-top-level-await:
         specifier: ^1.6.0
-        version: 1.6.0(@swc/helpers@0.5.18)(rollup@4.59.1)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 1.6.0(@swc/helpers@0.5.18)(rollup@4.59.1)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       vite-plugin-wasm:
         specifier: 'catalog:'
-        version: 3.6.0(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 3.6.0(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
     devDependencies:
       '@biomejs/biome':
         specifier: 'catalog:'
@@ -393,10 +393,10 @@ importers:
         version: 1.0.11
       '@vitejs/plugin-react':
         specifier: 'catalog:'
-        version: 6.0.1(babel-plugin-react-compiler@19.1.0-rc.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 6.0.1(babel-plugin-react-compiler@19.1.0-rc.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       '@vitejs/plugin-react-swc':
         specifier: ^4.3.0
-        version: 4.3.0(@swc/helpers@0.5.18)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 4.3.0(@swc/helpers@0.5.18)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       baseline-browser-mapping:
         specifier: ^2.10.9
         version: 2.10.9
@@ -408,13 +408,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: 'catalog:'
-        version: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+        version: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
       vite-plugin-babel:
         specifier: ^1.6.0
-        version: 1.6.0(@babel/core@7.29.0)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 1.6.0(@babel/core@7.29.0)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       vite-plugin-i18next-loader:
         specifier: ^3.1.3
-        version: 3.1.3(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 3.1.3(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
 
   packages/react:
     dependencies:
@@ -454,7 +454,7 @@ importers:
         version: 19.2.3(@types/react@19.2.14)
       '@vitejs/plugin-react':
         specifier: 'catalog:'
-        version: 6.0.1(babel-plugin-react-compiler@19.1.0-rc.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 6.0.1(babel-plugin-react-compiler@19.1.0-rc.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -472,10 +472,10 @@ importers:
         version: 5.9.3
       vite:
         specifier: 'catalog:'
-        version: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+        version: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
       vite-plugin-dts:
         specifier: 'catalog:'
-        version: 4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
 
   packages/react-full:
     dependencies:
@@ -530,7 +530,7 @@ importers:
         version: 1.2.0
       '@vitejs/plugin-react':
         specifier: 'catalog:'
-        version: 6.0.1(babel-plugin-react-compiler@19.1.0-rc.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 6.0.1(babel-plugin-react-compiler@19.1.0-rc.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       babel-plugin-react-compiler:
         specifier: 19.1.0-rc.3
         version: 19.1.0-rc.3
@@ -548,16 +548,16 @@ importers:
         version: 5.9.3
       vite:
         specifier: 'catalog:'
-        version: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+        version: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
       vite-plugin-dts:
         specifier: 'catalog:'
-        version: 4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       vite-plugin-svgr:
         specifier: 'catalog:'
-        version: 4.5.0(rollup@4.59.1)(typescript@5.9.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 4.5.0(rollup@4.59.1)(typescript@5.9.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       vite-plugin-wasm:
         specifier: 'catalog:'
-        version: 3.6.0(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 3.6.0(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
 
   packages/ttml:
     devDependencies:
@@ -569,10 +569,10 @@ importers:
         version: 5.9.3
       vite:
         specifier: 'catalog:'
-        version: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+        version: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
       vite-plugin-dts:
         specifier: ^4.3.0
-        version: 4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
 
   packages/ttml-processor:
     dependencies:
@@ -612,10 +612,10 @@ importers:
         version: 7.4.3(@pixi/core@7.4.3)(@pixi/display@7.4.3(@pixi/core@7.4.3))
       '@vitejs/plugin-vue':
         specifier: ^6.0.5
-        version: 6.0.5(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))(vue@3.5.30(typescript@5.9.3))
+        version: 6.0.5(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))(vue@3.5.30(typescript@5.9.3))
       '@vitejs/plugin-vue-jsx':
         specifier: ^5.1.5
-        version: 5.1.5(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))(vue@3.5.30(typescript@5.9.3))
+        version: 5.1.5(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))(vue@3.5.30(typescript@5.9.3))
       '@vue/tsconfig':
         specifier: ^0.9.0
         version: 0.9.0(typescript@5.9.3)(vue@3.5.30(typescript@5.9.3))
@@ -630,16 +630,16 @@ importers:
         version: 5.9.3
       vite:
         specifier: 'catalog:'
-        version: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+        version: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
       vite-plugin-dts:
         specifier: ^4.5.3
-        version: 4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       vite-plugin-top-level-await:
         specifier: ^1.6.0
-        version: 1.6.0(@swc/helpers@0.5.18)(rollup@4.59.1)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 1.6.0(@swc/helpers@0.5.18)(rollup@4.59.1)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       vite-plugin-wasm:
         specifier: 'catalog:'
-        version: 3.6.0(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))
+        version: 3.6.0(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))
       vue:
         specifier: ^3.5.30
         version: 3.5.30(typescript@5.9.3)
@@ -1895,10 +1895,12 @@ packages:
 
   '@million/install@1.0.14':
     resolution: {integrity: sha512-xZvj4AEHc5hyn8RCiLl9dYNqggj2fa0lgNvUkCiJyhRJPNE2hZrUa/Ka0Weu82VpBaO//zujG0YErk7osjNXPA==}
+    deprecated: This package is no longer maintained
     hasBin: true
 
   '@million/lint@1.0.14':
     resolution: {integrity: sha512-u6/kglVwZRu5+GMmtkNlGLqJVkgTl0TtM+hLa9rBg7pldx+5NG5bk45NvL37uZmAr2Xfa1C6qHb7GrFwfP372g==}
+    deprecated: This package is no longer maintained
     hasBin: true
 
   '@monaco-editor/loader@1.7.0':
@@ -2019,9 +2021,6 @@ packages:
 
   '@napi-rs/wasm-runtime@0.2.4':
     resolution: {integrity: sha512-9zESzOO5aDByvhIAsOy9TbpZ0Ur2AJbUI7UT73kcUTS2mxAMHOBaa1st/jAymNoCtvrit99kkzT1FZuXVcgfIQ==}
-
-  '@napi-rs/wasm-runtime@1.1.1':
-    resolution: {integrity: sha512-p64ah1M1ld8xjWv3qbvFwHiFVWrq1yFvV4f7w+mzaqiR4IlSgkqhcRdHwsGgomwzBH51sRY4NEowLxnaBjcW/A==}
 
   '@npmcli/agent@4.0.0':
     resolution: {integrity: sha512-kAQTcEN9E8ERLVg5AsGwLNoFb+oEG6engbqAU2P43gD4JEIkNGMHdVQ096FsOAAYpZPB0RSt0zgInKIAS1l5QA==}
@@ -2222,9 +2221,6 @@ packages:
 
   '@oslojs/encoding@1.1.0':
     resolution: {integrity: sha512-70wQhgYmndg4GCPxPPxPGevRKqTIJ2Nh4OkiMWmDAVYsTQ+Ta7Sq+rPevXyXGdzr30/qZBnyOalCszoMxlyldQ==}
-
-  '@oxc-project/types@0.120.0':
-    resolution: {integrity: sha512-k1YNu55DuvAip/MGE1FTsIuU3FUCn6v/ujG9V7Nq5Df/kX2CWb13hhwD0lmJGMGqE+bE1MXvv9SZVnMzEXlWcg==}
 
   '@pagefind/darwin-arm64@1.4.0':
     resolution: {integrity: sha512-2vMqkbv3lbx1Awea90gTaBsvpzgRs7MuSgKDxW0m9oV1GPZCZbZBJg/qL83GIUEN2BFlY46dtUZi54pwH+/pTQ==}
@@ -3130,95 +3126,6 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@rolldown/binding-android-arm64@1.0.0-rc.10':
-    resolution: {integrity: sha512-jOHxwXhxmFKuXztiu1ORieJeTbx5vrTkcOkkkn2d35726+iwhrY1w/+nYY/AGgF12thg33qC3R1LMBF5tHTZHg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [android]
-
-  '@rolldown/binding-darwin-arm64@1.0.0-rc.10':
-    resolution: {integrity: sha512-gED05Teg/vtTZbIJBc4VNMAxAFDUPkuO/rAIyyxZjTj1a1/s6z5TII/5yMGZ0uLRCifEtwUQn8OlYzuYc0m70w==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [darwin]
-
-  '@rolldown/binding-darwin-x64@1.0.0-rc.10':
-    resolution: {integrity: sha512-rI15NcM1mA48lqrIxVkHfAqcyFLcQwyXWThy+BQ5+mkKKPvSO26ir+ZDp36AgYoYVkqvMcdS8zOE6SeBsR9e8A==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [darwin]
-
-  '@rolldown/binding-freebsd-x64@1.0.0-rc.10':
-    resolution: {integrity: sha512-XZRXHdTa+4ME1MuDVp021+doQ+z6Ei4CCFmNc5/sKbqb8YmkiJdj8QKlV3rCI0AJtAeSB5n0WGPuJWNL9p/L2w==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [freebsd]
-
-  '@rolldown/binding-linux-arm-gnueabihf@1.0.0-rc.10':
-    resolution: {integrity: sha512-R0SQMRluISSLzFE20sPWYHVmJdDQnRyc/FzSCN72BqQmh2SOZUFG+N3/vBZpR4C6WpEUVYJLrYUXaj43sJsNLA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm]
-    os: [linux]
-
-  '@rolldown/binding-linux-arm64-gnu@1.0.0-rc.10':
-    resolution: {integrity: sha512-Y1reMrV/o+cwpduYhJuOE3OMKx32RMYCidf14y+HssARRmhDuWXJ4yVguDg2R/8SyyGNo+auzz64LnPK9Hq6jg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [linux]
-
-  '@rolldown/binding-linux-arm64-musl@1.0.0-rc.10':
-    resolution: {integrity: sha512-vELN+HNb2IzuzSBUOD4NHmP9yrGwl1DVM29wlQvx1OLSclL0NgVWnVDKl/8tEks79EFek/kebQKnNJkIAA4W2g==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [linux]
-
-  '@rolldown/binding-linux-ppc64-gnu@1.0.0-rc.10':
-    resolution: {integrity: sha512-ZqrufYTgzxbHwpqOjzSsb0UV/aV2TFIY5rP8HdsiPTv/CuAgCRjM6s9cYFwQ4CNH+hf9Y4erHW1GjZuZ7WoI7w==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [ppc64]
-    os: [linux]
-
-  '@rolldown/binding-linux-s390x-gnu@1.0.0-rc.10':
-    resolution: {integrity: sha512-gSlmVS1FZJSRicA6IyjoRoKAFK7IIHBs7xJuHRSmjImqk3mPPWbR7RhbnfH2G6bcmMEllCt2vQ/7u9e6bBnByg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [s390x]
-    os: [linux]
-
-  '@rolldown/binding-linux-x64-gnu@1.0.0-rc.10':
-    resolution: {integrity: sha512-eOCKUpluKgfObT2pHjztnaWEIbUabWzk3qPZ5PuacuPmr4+JtQG4k2vGTY0H15edaTnicgU428XW/IH6AimcQw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [linux]
-
-  '@rolldown/binding-linux-x64-musl@1.0.0-rc.10':
-    resolution: {integrity: sha512-Xdf2jQbfQowJnLcgYfD/m0Uu0Qj5OdxKallD78/IPPfzaiaI4KRAwZzHcKQ4ig1gtg1SuzC7jovNiM2TzQsBXA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [linux]
-
-  '@rolldown/binding-openharmony-arm64@1.0.0-rc.10':
-    resolution: {integrity: sha512-o1hYe8hLi1EY6jgPFyxQgQ1wcycX+qz8eEbVmot2hFkgUzPxy9+kF0u0NIQBeDq+Mko47AkaFFaChcvZa9UX9Q==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [openharmony]
-
-  '@rolldown/binding-wasm32-wasi@1.0.0-rc.10':
-    resolution: {integrity: sha512-Ugv9o7qYJudqQO5Y5y2N2SOo6S4WiqiNOpuQyoPInnhVzCY+wi/GHltcLHypG9DEUYMB0iTB/huJrpadiAcNcA==}
-    engines: {node: '>=14.0.0'}
-    cpu: [wasm32]
-
-  '@rolldown/binding-win32-arm64-msvc@1.0.0-rc.10':
-    resolution: {integrity: sha512-7UODQb4fQUNT/vmgDZBl3XOBAIOutP5R3O/rkxg0aLfEGQ4opbCgU5vOw/scPe4xOqBwL9fw7/RP1vAMZ6QlAQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [win32]
-
-  '@rolldown/binding-win32-x64-msvc@1.0.0-rc.10':
-    resolution: {integrity: sha512-PYxKHMVHOb5NJuDL53vBUl1VwUjymDcYI6rzpIni0C9+9mTiJedvUxSk7/RPp7OOAm3v+EjgMu9bIy3N6b408w==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [win32]
-
   '@rolldown/pluginutils@1.0.0-rc.10':
     resolution: {integrity: sha512-UkVDEFk1w3mveXeKgaTuYfKWtPbvgck1dT8TUG3bnccrH0XtLTuAyfCoks4Q/M5ZGToSVJTIQYCzy2g/atAOeg==}
 
@@ -3749,9 +3656,6 @@ packages:
   '@tufjs/models@4.1.0':
     resolution: {integrity: sha512-Y8cK9aggNRsqJVaKUlEYs4s7CvQ1b1ta2DVPyAimb0I2qhzjNk+A+mxvll/klL0RlfuIUei8BF7YWiua4kQqww==}
     engines: {node: ^20.17.0 || >=22.9.0}
-
-  '@tybys/wasm-util@0.10.1':
-    resolution: {integrity: sha512-9tTaPJLSiejZKx+Bmog4uSubteqTvFrVrURwkmHixBo0G4seD0zUxp98E1DzUBJxLQ3NPwXrGKDiVjwx/DpPsg==}
 
   '@tybys/wasm-util@0.9.0':
     resolution: {integrity: sha512-6+7nlbMVX/PVDCwaIQ8nTOPveOcFLSt8GcXdx8hD0bt39uWxYT88uXzqTd4fTvqta7oeUJqudepapKNt2DYJFw==}
@@ -5370,6 +5274,7 @@ packages:
   glob@11.1.0:
     resolution: {integrity: sha512-vuNwKSaKiqm7g0THUBu2x7ckSs3XJLXE+2ssL7/MfTGPLLcrJQ/4Uq1CjPTtO5cCIiRxqvN6Twy1qOwhL0Xjcw==}
     engines: {node: 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
   glob@13.0.6:
@@ -5378,7 +5283,7 @@ packages:
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-dirs@3.0.1:
     resolution: {integrity: sha512-NBcGGFbBA9s1VzD41QXDG+3++t9Mn5t1FpLdhESY6oKY4gYTFpX4wO3sqGUa0Srjtbfj3szX0RnemmrVRUdULA==}
@@ -7521,11 +7426,6 @@ packages:
     resolution: {integrity: sha512-l0OE8wL34P4nJH/H2ffoaniAokM2qSmrtXHmlpvYr5AVVX8msAyW0l8NVJFDxlSK4u3Uh/f41cQheDVdnYijwQ==}
     hasBin: true
 
-  rolldown@1.0.0-rc.10:
-    resolution: {integrity: sha512-q7j6vvarRFmKpgJUT8HCAUljkgzEp4LAhPlJUvQhA5LA1SUL36s5QCysMutErzL3EbNOZOkoziSx9iZC4FddKA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    hasBin: true
-
   rollup@4.59.1:
     resolution: {integrity: sha512-iZKH8BeoCwTCBTZBZWQQMreekd4mdomwdjIQ40GC1oZm6o+8PnNMIxFOiCsGMWeS8iDJ7KZcl7KwmKk/0HOQpA==}
     engines: {node: '>=18.0.0', npm: '>=8.0.0'}
@@ -7928,7 +7828,7 @@ packages:
   tar@6.2.1:
     resolution: {integrity: sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==}
     engines: {node: '>=10'}
-    deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exhorbitant rates) by contacting i@izs.me
+    deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   tar@7.5.11:
     resolution: {integrity: sha512-ChjMH33/KetonMTAtpYdgUFr0tbz69Fp2v7zWxQfYZX4g5ZN2nOBXm1R2xyA+lMIKrLKIoKAwFj93jE/avX9cQ==}
@@ -8455,16 +8355,15 @@ packages:
       yaml:
         optional: true
 
-  vite@8.0.1:
-    resolution: {integrity: sha512-wt+Z2qIhfFt85uiyRt5LPU4oVEJBXj8hZNWKeqFG4gRG/0RaRGJ7njQCwzFVjO+v4+Ipmf5CY7VdmZRAYYBPHw==}
+  vite@7.3.2:
+    resolution: {integrity: sha512-Bby3NOsna2jsjfLVOHKes8sGwgl4TT0E6vvpYgnAYDIF/tie7MRaFthmKuHx1NSXjiTueXH3do80FMQgvEktRg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
       '@types/node': ^20.19.0 || >=22.12.0
-      '@vitejs/devtools': ^0.1.0
-      esbuild: ^0.27.0
       jiti: '>=1.21.0'
       less: ^4.0.0
+      lightningcss: ^1.21.0
       sass: ^1.70.0
       sass-embedded: ^1.70.0
       stylus: '>=0.54.8'
@@ -8475,13 +8374,11 @@ packages:
     peerDependenciesMeta:
       '@types/node':
         optional: true
-      '@vitejs/devtools':
-        optional: true
-      esbuild:
-        optional: true
       jiti:
         optional: true
       less:
+        optional: true
+      lightningcss:
         optional: true
       sass:
         optional: true
@@ -8895,10 +8792,10 @@ snapshots:
       '@babel/helper-compilation-targets': 7.27.2
       '@babel/helper-module-transforms': 7.28.3(@babel/core@7.28.5)
       '@babel/helpers': 7.28.4
-      '@babel/parser': 7.28.5
+      '@babel/parser': 7.29.2
       '@babel/template': 7.27.2
       '@babel/traverse': 7.28.5
-      '@babel/types': 7.28.5
+      '@babel/types': 7.29.0
       '@jridgewell/remapping': 2.3.5
       convert-source-map: 2.0.0
       debug: 4.4.3
@@ -10081,13 +9978,6 @@ snapshots:
       '@emnapi/runtime': 1.9.1
       '@tybys/wasm-util': 0.9.0
 
-  '@napi-rs/wasm-runtime@1.1.1':
-    dependencies:
-      '@emnapi/core': 1.9.1
-      '@emnapi/runtime': 1.9.1
-      '@tybys/wasm-util': 0.10.1
-    optional: true
-
   '@npmcli/agent@4.0.0':
     dependencies:
       agent-base: 7.1.4
@@ -10345,8 +10235,6 @@ snapshots:
       '@octokit/openapi-types': 24.2.0
 
   '@oslojs/encoding@1.1.0': {}
-
-  '@oxc-project/types@0.120.0': {}
 
   '@pagefind/darwin-arm64@1.4.0':
     optional: true
@@ -11282,53 +11170,6 @@ snapshots:
       '@types/react': 19.2.14
       '@types/react-dom': 19.2.3(@types/react@19.2.14)
 
-  '@rolldown/binding-android-arm64@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-darwin-arm64@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-darwin-x64@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-freebsd-x64@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-linux-arm-gnueabihf@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-linux-arm64-gnu@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-linux-arm64-musl@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-linux-ppc64-gnu@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-linux-s390x-gnu@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-linux-x64-gnu@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-linux-x64-musl@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-openharmony-arm64@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-wasm32-wasi@1.0.0-rc.10':
-    dependencies:
-      '@napi-rs/wasm-runtime': 1.1.1
-    optional: true
-
-  '@rolldown/binding-win32-arm64-msvc@1.0.0-rc.10':
-    optional: true
-
-  '@rolldown/binding-win32-x64-msvc@1.0.0-rc.10':
-    optional: true
-
   '@rolldown/pluginutils@1.0.0-rc.10': {}
 
   '@rolldown/pluginutils@1.0.0-rc.2': {}
@@ -11653,7 +11494,7 @@ snapshots:
 
   '@svgr/hast-util-to-babel-ast@8.0.0':
     dependencies:
-      '@babel/types': 7.28.5
+      '@babel/types': 7.29.0
       entities: 4.5.0
 
   '@svgr/plugin-jsx@8.1.0(@svgr/core@8.1.0(typescript@5.9.3))':
@@ -11799,11 +11640,6 @@ snapshots:
       '@tufjs/canonical-json': 2.0.0
       minimatch: 10.2.4
 
-  '@tybys/wasm-util@0.10.1':
-    dependencies:
-      tslib: 2.8.1
-    optional: true
-
   '@tybys/wasm-util@0.9.0':
     dependencies:
       tslib: 2.8.1
@@ -11936,11 +11772,11 @@ snapshots:
       react: 19.2.4
       vue: 3.5.30(typescript@5.9.3)
 
-  '@vitejs/plugin-react-swc@4.3.0(@swc/helpers@0.5.18)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))':
+  '@vitejs/plugin-react-swc@4.3.0(@swc/helpers@0.5.18)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))':
     dependencies:
       '@rolldown/pluginutils': 1.0.0-rc.7
       '@swc/core': 1.15.18(@swc/helpers@0.5.18)
-      vite: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+      vite: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
     transitivePeerDependencies:
       - '@swc/helpers'
 
@@ -11956,29 +11792,29 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-react@6.0.1(babel-plugin-react-compiler@19.1.0-rc.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))':
+  '@vitejs/plugin-react@6.0.1(babel-plugin-react-compiler@19.1.0-rc.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))':
     dependencies:
       '@rolldown/pluginutils': 1.0.0-rc.7
-      vite: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+      vite: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
     optionalDependencies:
       babel-plugin-react-compiler: 19.1.0-rc.3
 
-  '@vitejs/plugin-vue-jsx@5.1.5(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))(vue@3.5.30(typescript@5.9.3))':
+  '@vitejs/plugin-vue-jsx@5.1.5(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))(vue@3.5.30(typescript@5.9.3))':
     dependencies:
       '@babel/core': 7.29.0
       '@babel/plugin-syntax-typescript': 7.28.6(@babel/core@7.29.0)
       '@babel/plugin-transform-typescript': 7.28.6(@babel/core@7.29.0)
       '@rolldown/pluginutils': 1.0.0-rc.10
       '@vue/babel-plugin-jsx': 2.0.1(@babel/core@7.29.0)
-      vite: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+      vite: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
       vue: 3.5.30(typescript@5.9.3)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-vue@6.0.5(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2))(vue@3.5.30(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.0.5(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2))(vue@3.5.30(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.0-rc.2
-      vite: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+      vite: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
       vue: 3.5.30(typescript@5.9.3)
 
   '@volar/language-core@2.4.27':
@@ -12024,7 +11860,7 @@ snapshots:
 
   '@vue/compiler-core@3.5.26':
     dependencies:
-      '@babel/parser': 7.29.0
+      '@babel/parser': 7.29.2
       '@vue/shared': 3.5.26
       entities: 7.0.0
       estree-walker: 2.0.2
@@ -14455,6 +14291,7 @@ snapshots:
       lightningcss-linux-x64-musl: 1.32.0
       lightningcss-win32-arm64-msvc: 1.32.0
       lightningcss-win32-x64-msvc: 1.32.0
+    optional: true
 
   lil-gui@0.21.0: {}
 
@@ -15341,7 +15178,7 @@ snapshots:
       proc-log: 6.1.0
       semver: 7.7.2
       tar: 7.5.11
-      tinyglobby: 0.2.12
+      tinyglobby: 0.2.15
       which: 6.0.1
     transitivePeerDependencies:
       - supports-color
@@ -16387,27 +16224,6 @@ snapshots:
     dependencies:
       glob: 10.5.0
 
-  rolldown@1.0.0-rc.10:
-    dependencies:
-      '@oxc-project/types': 0.120.0
-      '@rolldown/pluginutils': 1.0.0-rc.10
-    optionalDependencies:
-      '@rolldown/binding-android-arm64': 1.0.0-rc.10
-      '@rolldown/binding-darwin-arm64': 1.0.0-rc.10
-      '@rolldown/binding-darwin-x64': 1.0.0-rc.10
-      '@rolldown/binding-freebsd-x64': 1.0.0-rc.10
-      '@rolldown/binding-linux-arm-gnueabihf': 1.0.0-rc.10
-      '@rolldown/binding-linux-arm64-gnu': 1.0.0-rc.10
-      '@rolldown/binding-linux-arm64-musl': 1.0.0-rc.10
-      '@rolldown/binding-linux-ppc64-gnu': 1.0.0-rc.10
-      '@rolldown/binding-linux-s390x-gnu': 1.0.0-rc.10
-      '@rolldown/binding-linux-x64-gnu': 1.0.0-rc.10
-      '@rolldown/binding-linux-x64-musl': 1.0.0-rc.10
-      '@rolldown/binding-openharmony-arm64': 1.0.0-rc.10
-      '@rolldown/binding-wasm32-wasi': 1.0.0-rc.10
-      '@rolldown/binding-win32-arm64-msvc': 1.0.0-rc.10
-      '@rolldown/binding-win32-x64-msvc': 1.0.0-rc.10
-
   rollup@4.59.1:
     dependencies:
       '@types/estree': 1.0.8
@@ -17336,12 +17152,12 @@ snapshots:
       - bare-abort-controller
       - react-native-b4a
 
-  vite-plugin-babel@1.6.0(@babel/core@7.29.0)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)):
+  vite-plugin-babel@1.6.0(@babel/core@7.29.0)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)):
     dependencies:
       '@babel/core': 7.29.0
-      vite: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+      vite: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
 
-  vite-plugin-dts@4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)):
+  vite-plugin-dts@4.5.4(@types/node@25.0.3)(rollup@4.59.1)(typescript@5.9.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)):
     dependencies:
       '@microsoft/api-extractor': 7.55.2(@types/node@25.0.3)
       '@rollup/pluginutils': 5.3.0(rollup@4.59.1)
@@ -17354,20 +17170,20 @@ snapshots:
       magic-string: 0.30.21
       typescript: 5.9.3
     optionalDependencies:
-      vite: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+      vite: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
     transitivePeerDependencies:
       - '@types/node'
       - rollup
       - supports-color
 
-  vite-plugin-glsl@1.5.6(@rollup/pluginutils@5.3.0(rollup@4.59.1))(esbuild@0.27.4)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)):
+  vite-plugin-glsl@1.5.6(@rollup/pluginutils@5.3.0(rollup@4.59.1))(esbuild@0.27.4)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)):
     dependencies:
-      vite: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+      vite: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
     optionalDependencies:
       '@rollup/pluginutils': 5.3.0(rollup@4.59.1)
       esbuild: 0.27.4
 
-  vite-plugin-i18next-loader@3.1.3(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)):
+  vite-plugin-i18next-loader@3.1.3(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)):
     dependencies:
       dot-prop: 10.1.0
       glob: 11.1.0
@@ -17375,38 +17191,38 @@ snapshots:
       marked: 15.0.12
       marked-terminal: 7.3.0(marked@15.0.12)
       ts-deepmerge: 7.0.3
-      vite: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+      vite: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
 
   vite-plugin-lightningcss@0.0.5:
     dependencies:
       browserslist: 4.28.1
       lightningcss: 1.30.2
 
-  vite-plugin-svgr@4.5.0(rollup@4.59.1)(typescript@5.9.3)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)):
+  vite-plugin-svgr@4.5.0(rollup@4.59.1)(typescript@5.9.3)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)):
     dependencies:
       '@rollup/pluginutils': 5.3.0(rollup@4.59.1)
       '@svgr/core': 8.1.0(typescript@5.9.3)
       '@svgr/plugin-jsx': 8.1.0(@svgr/core@8.1.0(typescript@5.9.3))
-      vite: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+      vite: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
     transitivePeerDependencies:
       - rollup
       - supports-color
       - typescript
 
-  vite-plugin-top-level-await@1.6.0(@swc/helpers@0.5.18)(rollup@4.59.1)(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)):
+  vite-plugin-top-level-await@1.6.0(@swc/helpers@0.5.18)(rollup@4.59.1)(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)):
     dependencies:
       '@rollup/plugin-virtual': 3.0.2(rollup@4.59.1)
       '@swc/core': 1.15.8(@swc/helpers@0.5.18)
       '@swc/wasm': 1.15.8
       uuid: 10.0.0
-      vite: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+      vite: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
     transitivePeerDependencies:
       - '@swc/helpers'
       - rollup
 
-  vite-plugin-wasm@3.6.0(vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)):
+  vite-plugin-wasm@3.6.0(vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)):
     dependencies:
-      vite: 8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2)
+      vite: 7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2)
 
   vite@7.3.1(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2):
     dependencies:
@@ -17423,17 +17239,18 @@ snapshots:
       sass: 1.98.0
       yaml: 2.8.2
 
-  vite@8.0.1(@types/node@25.0.3)(esbuild@0.27.4)(sass@1.98.0)(yaml@2.8.2):
+  vite@7.3.2(@types/node@25.0.3)(lightningcss@1.32.0)(sass@1.98.0)(yaml@2.8.2):
     dependencies:
-      lightningcss: 1.32.0
+      esbuild: 0.27.4
+      fdir: 6.5.0(picomatch@4.0.3)
       picomatch: 4.0.3
       postcss: 8.5.8
-      rolldown: 1.0.0-rc.10
+      rollup: 4.59.1
       tinyglobby: 0.2.15
     optionalDependencies:
       '@types/node': 25.0.3
-      esbuild: 0.27.4
       fsevents: 2.3.3
+      lightningcss: 1.32.0
       sass: 1.98.0
       yaml: 2.8.2
 
